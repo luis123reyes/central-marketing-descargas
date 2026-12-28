@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "bytes": 138374221,
+  "sha256": "a8c34a13980433c2e224c2e105799bdbaab4d7e98163a2d8c70d8059fb953b76",
+  "sha512": "0c2bfc144d17e3e206afa97fd5af9ac5f006ed4fc97b5db0cb286335346adffa6a6822df795a67a026cf20409288f1b2fcc35421a96ecc8f36ce05eb1999e91f",
+  "partes": [
+    "v1.1.0/parte-0",
+    "v1.1.0/parte-1",
+    "v1.1.0/parte-2",
+    "v1.1.0/parte-3"
+  ]
+}
