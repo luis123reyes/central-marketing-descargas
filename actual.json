@@ -1,12 +1,12 @@
 {
-  "version": "1.1.1",
-  "bytes": 138376264,
-  "sha256": "2ea06fddc2d7db2147e9d7c0c6878f999c3ce9fd55857339a8837b1891a16490",
-  "sha512": "9d81d68aea3f060d38ceb4687a7384a85abb49b0418c9bfdc267bd948b217f396e619a0e6a8c7d1c41af0d2fc60c7cdf152de22226947145ccadfd2f9935720d",
+  "version": "1.1.2",
+  "bytes": 138376413,
+  "sha256": "0dcd6def358fd73af6ff21706f88b723122412234dae9c60a68f81429395cd3b",
+  "sha512": "88b167a86a4fae84a61c274bd93bc221ec7f0bc45ea8cc8d576fbfdc5757669a064be5cac935f82b3fd3a8d8e48c4c5350928abd81c43fe38e927cb2a6e1732a",
   "partes": [
-    "v1.1.1/parte-0",
-    "v1.1.1/parte-1",
-    "v1.1.1/parte-2",
-    "v1.1.1/parte-3"
+    "v1.1.2/parte-0",
+    "v1.1.2/parte-1",
+    "v1.1.2/parte-2",
+    "v1.1.2/parte-3"
   ]
 }
